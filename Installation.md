@@ -1,4 +1,6 @@
-# Downloading:
+# Installing the Framework
+
+## Downloading:
 First of you would want to install our framework into your project.
 Begin by heading to the [INSERT DOWNLOAD HERE] over here you can download the latest version. It is recommended to always use the latest stable.
 
@@ -6,7 +8,7 @@ After downloading the framework you would want to insert this into your project,
 You will also want to put the autoloader.php file in your own PHP folder, this file makes sure that the framework is always loaded into your files.
 (It is highly recommended that you put all your backend PHP files in 1 folder named "PHP", this helps with organizing. if you do use multiple folders you will want to copy the autoloader.php into these folders and edit as needed.)
 
-# Configuration
+## Configuration
 After downloading the framework we get on to configuration the framework to our needs. 
 
 [INSERT HOW TO CONFIGURE HERE]
