@@ -11,6 +11,8 @@ You will also want to put the autoloader.php file in your own PHP folder, this f
 ## Configuration
 After downloading the framework we get on to configuration the framework to our needs. 
 
-[INSERT HOW TO CONFIGURE HERE]
+Open up the configuration file in the config folder, this file contains all the configurations for the framework. This should be pretty straight forward. But if not here are some explanations on what each setting does.
+
+[INSERT EXPLANATION HERE]
 
 Now you are ready to use the framework! Enjoy!
