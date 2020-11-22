@@ -41,7 +41,7 @@ Database Configurations:
 - Database_database: The database to connect to. (We will provide multiple database functionality later on)
 - UserTable: The table that your users are stored in, we recommend keeping this as default but you can change this as you wish.
 
-Now the next part is gonna be very difficult to understand, so if you don't know anything about mail servers. We recommend you first look this up before working with this.
+Now the next part is going to be very difficult to understand, so if you don't know anything about mail servers, we recommend you first look this up before working with this.
 
 Mail Configurations:
 - Mail_host: The host of your mail server.
