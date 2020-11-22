@@ -32,6 +32,6 @@ This function (and all other functions) have `public` and `static` in front of i
 ```php
 $user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
 ```
-This makes use of the SQL class. More information on that [here](SQL). `SQL::select` returns a value, which will be the value of a new variable `$user`.
+This makes use of the SQL class. More information on that [here](SQL#select-function). `SQL::select` returns a value, which will be the value of a new variable `$user`.
 
 ### Check Function
