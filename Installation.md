@@ -13,7 +13,7 @@ After downloading the framework we get on to configuration the framework to our 
 
 Open up the configuration file in the config folder, this file contains all the configurations for the framework. This should be pretty straight forward. But if not here are some explanations on what each setting does.
 
-`
+```
     public static string $Database_host = "example.com";
     public static string $Database_username = "username";
     public static string $Database_password = "12345";
@@ -28,6 +28,6 @@ Open up the configuration file in the config folder, this file contains all the 
     public static string $Mail_Password = "secret"; 
     public static string $Mail_SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS; 
     public static int $Mail_Port = 587;
-`
+```
 
 Now you are ready to use the framework! Enjoy!
