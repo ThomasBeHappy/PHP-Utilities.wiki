@@ -20,7 +20,7 @@ public static function attempt($username, $password, $remember = false) {
         return true;
     }
 ```
-
+This function attempts to log in
 Let's dissect the code to explain what it does.
 
 Defining the function:
