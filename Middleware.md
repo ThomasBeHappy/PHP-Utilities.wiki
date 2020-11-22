@@ -14,7 +14,7 @@ public static function auth() {
 ```
 This function checks if the authentication returns false. If it does it sends the user back to the previous page.
 If the `!Auth` returns true it gets send to the next page.
-<br>
+<br><br>
 First, let's Define the Function.
 ```php
 public static function auth() {
