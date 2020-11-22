@@ -1,4 +1,6 @@
 ## Using PHP-Utilities
 
-* [Home](home)
+* [Home](Home)
 * [Installation](Installation)
+* Classes
+  [Auth](Auth)
