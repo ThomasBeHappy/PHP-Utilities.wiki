@@ -155,3 +155,36 @@ return $user;
 ```
 
 At the end of the function, we return `$user`. This means that the value of `$user` can be passed by running the function like: `$result = Auth::user()` from any file (where the class is loaded).
+
+## Code Examples
+This is how the [Attempt Function](Auth#attempt-function) can be used:
+```php
+<?php
+if($_SERVER['REQUEST_METHOD'] == 'POST') {
+    if(Auth::attempt()) {
+        header("Location: home.php");
+    }
+}
+?>
+```
+
+***
+
+This is how the [Check Function](Auth#check-function) can be used _(also seen in the [User Function](Auth#user-function))_:
+```php
+<?php
+if(!Auth::check()) {
+    return false;
+}
+?>
+```
+
+***
+
+This is how the [User Function](Auth#user-function) can be used:
+```php
+<?php
+$user = Auth::user();
+echo Username: . "$user[1]";
+?>
+```
