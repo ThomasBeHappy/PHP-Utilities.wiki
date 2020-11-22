@@ -1,9 +1,9 @@
 ## Explaining the Middleware Class
-This page will be explaining what the Middleware function does and how it works with some examples
+This page will be explaining what every function does and how it works with some examples.
 
 ### Auth Function
-This is how the auth check function looks like.
- 
+This is what the auth function looks like:
+
 ```php
 public static function auth() {
     if(!Auth::check()) {
