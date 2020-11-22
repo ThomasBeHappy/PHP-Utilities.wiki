@@ -21,7 +21,7 @@ public static function attempt($username, $password, $remember = false) {
     }
 ```
 
-Let's go through every line of code to explain what it does.
+Let's dissect the code to explain what it does.
 
 Defining the function:
 ```php 
@@ -33,5 +33,33 @@ This function (and all other functions) have `public` and `static` in front of i
 $user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
 ```
 This makes use of the SQL class. More information on that [here](SQL#select-function). `SQL::select` returns a value, which will be the value of a new variable `$user`.
+
+```php
+if(!$user) {
+    return false;
+}
+```
+Here we check if `$user` has a value of false or if it doesn't have any value. If the latter is true, we return false.
+
+```php
+if(!password_verify($password, $user["password"])) { 
+    return false; 
+}
+```
+In this part we verify the password the user submitted with the selected users hashed password. If the passwords don't match, it will output false, thus returning false.
+
+```php
+if($remember) {
+    setcookie("loggedin", $user["id"], "86400 * 7"); 
+} else {
+    $_SESSION["loggedin"] = $user["id"]; 
+}
+```
+Here we check if the 'remember me' box has been selected. If it has, we set a cookie with the name `loggedin`. We give it the value of the users id. The third parameter, `"86400 * 7"`, is for when the cookie expires in seconds. 86400 seconds is equal to one day. Multiply that by 7 and the cookie expires for one week.
+
+```php
+return true;
+```
+At the end of the function we return true to signify that the function has gone well.
 
 ### Check Function
