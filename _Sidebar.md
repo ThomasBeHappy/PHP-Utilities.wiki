@@ -4,5 +4,5 @@
 * [Installation](Installation)
 * Classes
   * [Auth](Auth)
-  * [Auth](Auth)
-  * [Auth](Auth)
+  * [SQL](SQL)
+  * [Middleware](Middleware)
