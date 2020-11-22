@@ -1,17 +1,17 @@
 # Installing the Framework
 
 ## Downloading:
-First of you would want to install our framework into your project.
-Begin by heading to the [releases section](https://github.com/ThomasBeHappy/PHP-Utilities/releases) over here you can download the latest version. It is recommended to always use the latest stable.
+First, you would want to install our framework into your project.
+Begin by heading to the [releases page](https://github.com/ThomasBeHappy/PHP-Utilities/releases). Here you can download the latest version. It is recommended to always use the latest stable version.
 
-After downloading the framework you would want to insert this into your project, unzip the framework and put the folders in your project.
-You will also want to put the autoloader.php file in your own PHP folder, this file makes sure that the framework is always loaded into your files.
-(It is highly recommended that you put all your backend PHP files in 1 folder named "PHP", this helps with organizing. if you do use multiple folders you will want to copy the autoloader.php into these folders and edit as needed.)
+After downloading the framework you have to insert it into your project by unzipping the framework and putting the folders in your project.
+Make sure to put the `autoloader.php` file in your own PHP folder. This file makes sure that the framework is always loaded on every page.
+(It is highly recommended that you put all your backend PHP files in 1 folder named "PHP", because this helps with organizing. If you use multiple folders you will have to copy `autoloader.php` into these folders and edit as needed.)
 
 ## Configuration
-After downloading the framework we get on to configuration the framework to our needs. 
+After downloading the framework we get on to configuring the framework to your needs. 
 
-Open up the configuration file in the config folder, this file contains all the configurations for the framework. This should be pretty straight forward. But if not here are some explanations on what each setting does.
+Open up the configuration file in the config folder. This file contains all the configurations for the framework. This should be pretty straight forward. In case you have trouble understanding, here are some explanations on what each setting does.
 
 This is what the configurations file looks like.
 ```php
@@ -31,17 +31,17 @@ This is what the configurations file looks like.
     public static int $Mail_Port = 587;
 ```
 
-Now the explaining:
+The explanation:
 
 Database Configurations:
-- Database_host: This leads to the host of your database, most of the time this would be localhost if you got the database on the same server.
+- Database_host: This leads to the host of your database, most of the time this would be localhost if you have got the database on the same server.
 - Database_username: The username of your database connection.
 - Database_password: The password of your database connection.
 - Database_port: The port your SQL server runs on, leave this at 21 if you don't know.
 - Database_database: The database to connect to. (We will provide multiple database functionality later on)
-- UserTable: The table that your users are stored in, we recommend keeping this as default but you can change this as you wish.
+- UserTable: The table that your users are stored in, we recommend keeping this as default, but you can change this as you wish.
 
-Now the next part is going to be very difficult to understand, so if you don't know anything about mail servers, we recommend you first look this up before working with this.
+The next part might be very difficult for some to understand. If you have no understanding about mail servers, we recommend you look up how it works before working with this.
 
 Mail Configurations:
 - Mail_host: The host of your mail server.
