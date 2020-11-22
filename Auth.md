@@ -28,3 +28,8 @@ Defining the function:
 public static function attempt($username, $password, $remember = false) {
 ```
 This function (and all other functions) have `public` and `static` in front of it. `public` means it it accessible from any file (if the class has been required or included). `static` means that the function can be called without the class needing to be initialized. 
+
+```php
+$user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
+```
+This makes use of the SQL class. More information on that [here](SQL)
