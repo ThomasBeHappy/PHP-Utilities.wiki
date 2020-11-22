@@ -1,6 +1,6 @@
-# Installing the Framework
+## Installing the Framework
 
-## Downloading:
+### Downloading:
 First, you would want to install our framework into your project.
 Begin by heading to the [releases page](https://github.com/ThomasBeHappy/PHP-Utilities/releases). Here you can download the latest version. It is recommended to always use the latest stable version.
 
@@ -8,7 +8,7 @@ After downloading the framework you have to insert it into your project by unzip
 Make sure to put the `autoloader.php` file in your own PHP folder. This file makes sure that the framework is always loaded on every page.
 (It is highly recommended that you put all your backend PHP files in 1 folder named "PHP", because this helps with organizing. If you use multiple folders you will have to copy `autoloader.php` into these folders and edit as needed.)
 
-## Configuration
+### Configuration
 After downloading the framework we get on to configuring the framework to your needs. 
 
 Open up the configuration file in the config folder. This file contains all the configurations for the framework. This should be pretty straight forward. In case you have trouble understanding, here are some explanations on what each setting does.
@@ -31,7 +31,7 @@ This is what the configurations file looks like.
     public static int $Mail_Port = 587;
 ```
 
-### The explanation:
+*The explanation:*
 
 Database Configurations:
 - Database_host: This leads to the host of your database, most of the time this would be localhost if you have got the database on the same server.
