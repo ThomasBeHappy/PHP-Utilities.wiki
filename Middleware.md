@@ -1,4 +1,4 @@
-## Explaining the Middleware Function
+## Explaining the Middleware Class
 This page will be explaining what the Middleware function does and how it works with some examples
 
 ### Auth Function
