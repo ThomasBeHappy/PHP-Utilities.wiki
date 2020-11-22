@@ -4,3 +4,4 @@ For more support join our discord:
 Made by:
 - Thomas van Otterloo
 - Calvin Tangeman
+- Jelle Wijma
