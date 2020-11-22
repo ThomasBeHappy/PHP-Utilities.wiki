@@ -13,6 +13,7 @@ After downloading the framework we get on to configuration the framework to our 
 
 Open up the configuration file in the config folder, this file contains all the configurations for the framework. This should be pretty straight forward. But if not here are some explanations on what each setting does.
 
+This is what the configurations file looks like.
 ```php
     public static string $Database_host = "example.com";
     public static string $Database_username = "username";
@@ -29,5 +30,25 @@ Open up the configuration file in the config folder, this file contains all the 
     public static string $Mail_SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS; 
     public static int $Mail_Port = 587;
 ```
+
+Now the explaining:
+
+Database Configurations:
+- Database_host: This leads to the host of your database, most of the time this would be localhost if you got the database on the same server.
+- Database_username: The username of your database connection.
+- Database_password: The password of your database connection.
+- Database_port: The port your SQL server runs on, leave this at 21 if you don't know.
+- Database_database: The database to connect to. (We will provide multiple database functionality later on)
+- UserTable: The table that your users are stored in, we recommend keeping this as default but you can change this as you wish.
+
+Now the next part is gonna be very difficult to understand, so if you don't know anything about mail servers. We recommend you first look this up before working with this.
+
+Mail Configurations:
+- Mail_host: The host of your mail server.
+- Mail_SMTPAuth: Use SMTP Authorization?
+- Mail_Username: Username of your email account.
+- Mail_Password: Your email password.
+- Mail_SMTPSecure: The encryption type to use.
+- Mail_Port: The port to connect to.
 
 Now you are ready to use the framework! Enjoy!
