@@ -20,7 +20,7 @@ public static function attempt($username, $password, $remember = false) {
         return true;
     }
 ```
-This function attempts to log in.
+This function attempts to log in. It requires 3 parameters, but one is optional (explained below). The function will return `true` or `false`, depending on if the attempt to log in succeeds. 
 
 Let's dissect the code to explain what it does.
 
@@ -28,7 +28,7 @@ Defining the function:
 ```php 
 public static function attempt($username, $password, $remember = false) {
 ```
-This function (and all other functions) have `public` and `static` in front of it. `public` means it it accessible from any file (if the class has been required or included). `static` means that the function can be called without the class needing to be initialized. 
+This function (and all other functions) have `public` and `static` in front of it. `public` means it it accessible from any file (if the class has been required or included). `static` means that the function can be called without the class needing to be initialized. The last parameter `$remember = false` defaults to the value `false`, so adding a 'remember me' check in your form is not required if you don't want to use that.
 
 ```php
 $user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
