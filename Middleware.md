@@ -52,6 +52,9 @@ If the user is logged in, then we will just return false and let the user stay.
 ***
 
 **Code example**
+
+***
+
 Here is an example of how this would be used
 
 ```php
