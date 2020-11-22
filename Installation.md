@@ -31,7 +31,7 @@ This is what the configurations file looks like.
     public static int $Mail_Port = 587;
 ```
 
-*The explanation:*
+**The explanation:**
 
 Database Configurations:
 - Database_host: This leads to the host of your database, most of the time this would be localhost if you have got the database on the same server.
