@@ -8,4 +8,5 @@ For a guide on how to install PHP-Utilities, please read [[Installation]]
 ## Issues
 If you are having any issues, create an issue at <https://github.com/ThomasBeHappy/PHP-Utilities/issues>
 
-
+## Links
+* [Discord Server](https://discord.com/invite/8hsqaYTjjd)
