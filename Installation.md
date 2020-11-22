@@ -13,7 +13,7 @@ After downloading the framework we get on to configuration the framework to our 
 
 Open up the configuration file in the config folder, this file contains all the configurations for the framework. This should be pretty straight forward. But if not here are some explanations on what each setting does.
 
-```
+```php
     public static string $Database_host = "example.com";
     public static string $Database_username = "username";
     public static string $Database_password = "12345";
