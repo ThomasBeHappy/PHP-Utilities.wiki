@@ -185,6 +185,6 @@ This is how the [User Function](Auth#user-function) can be used:
 ```php
 <?php
 $user = Auth::user();
-echo Username: . "$user[1]";
+echo "Username:" . $user[1];
 ?>
 ```
