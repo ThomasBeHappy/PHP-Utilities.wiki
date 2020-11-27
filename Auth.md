@@ -34,7 +34,7 @@ This function (and all other functions) have `public` and `static` in front of i
 ***
 
 ```php
-$user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
+$user = SQL::select("SELECT * FROM " . USER_TABLE . " WHERE username = ?", $username);
 ```
 This makes use of the SQL class. More information on that [here](SQL#select-function). `SQL::select` returns a value, which will be the value of a new variable `$user`.
 
@@ -118,7 +118,7 @@ public static function user() {
         return false;
     }
 
-    $user = SQL::select("SELECT * FROM users WHERE id = ?", (isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"]));
+    $user = SQL::select("SELECT * FROM " . USER_TABLE . " WHERE id = ?", (isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"]));
         
     return $user; // In the end, return the user data
 }
@@ -137,9 +137,9 @@ Here we make use of the last function, the [Check Function](Auth#check-function)
 ***
 
 ```php
-$user = SQL::select("SELECT * FROM users WHERE id = ?", (isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"]));
+$user = SQL::select("SELECT * FROM " . USER_TABLE . " WHERE id = ?", (isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"]));
 ```
-This line of code needs some extra explanation. You have seen the part `$user = SQL::select("SELECT * FROM users WHERE id = ?",` before, just a little bit different. However, this part: `(isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"])` may not be familiar to you. 
+This line of code needs some extra explanation. You have seen the part `$user = SQL::select("SELECT * FROM " . USER_TABLE . " WHERE id = ?",` before, just a little bit different. However, this part: `(isset($_COOKIE["loggedin"]) ? $_COOKIE["loggedin"] : $_SESSION["loggedin"])` may not be familiar to you. 
 
 That code is known as a _Shorthand if-else ternary operator_, meaning that it's a shorter version of an _if-else-statement_. It consists of 3 parts: `(part 1 ? part 2 : part 3)` 
 Part 1 is the condition, so the condition of an _if-statement_, for example: `if(part 1) {`. If the output of that condition (part 1) is `true`, _part 2_ will be the result. If the condition outputs `false`, _part 3_ will be the result instead.
