@@ -5,7 +5,7 @@ This page will be explaining what every function does and how it works with some
 This is what the Attempt function looks like:
 ```php
 public static function attempt($username, $password, $remember = false) {
-    $user = SQL::select("SELECT * FROM " . Configuration::$UserTable . " WHERE username = ?", $username);
+    $user = SQL::select("SELECT * FROM " . USER_TABLE . " WHERE username = ?", $username);
     if(!$user) {
         return false;
     }
